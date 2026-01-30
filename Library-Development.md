@@ -11,3 +11,7 @@ graph TD;
     SOULS-->GameplayBehaviours;
     SOULS-->GameplaySensors;
 ```
+
+# Gameplay Behaviours
+
+The Gameplay Behaviours assembly contains scripts which manage character controllers
